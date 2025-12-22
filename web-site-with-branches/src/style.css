@@ -81,3 +81,232 @@ header:hover {
   transition: 0.3s;
   transform: translateY(-5px);
 }
+
+#aboutUs {
+  width: 100%;
+  height: 600px;
+  background-image: url("../public/ContentCar.jpg");
+  margin-top: 180px;
+  border-radius: 20px;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+#title {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+  padding-top: 200px;
+  padding-left: 100px;
+  color: white;
+}
+
+#aboutUsText {
+  color: white;
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: 100px;
+  margin-top: 20px;
+}
+
+#devIcon {
+  background-color: white;
+  border-radius: 35px;
+}
+
+.ceoCard {
+  padding: 10px;
+  width: 255px;
+  border-radius: 40px;
+}
+
+#aboutMe {
+  color: white;
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  margin-top: 70px;
+  margin-left: 10px;
+}
+
+#ceoCardDiv {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  border: 1px solid white;
+  width: 900px;
+  padding: 10px;
+  border-radius: 40px;
+  justify-self: center;
+}
+
+#historyTitle {
+  color: white;
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  width: 450px;
+}
+
+.historyTextes {
+  color: white;
+  font-size: 14px;
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 20px;
+  width: 420px;
+}
+
+#historyDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  color: white;
+  margin-top: 100px;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+#historyDiv.visible {
+  transform: translateY(0);
+}
+
+#historyTextDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: center;
+  align-items: center;
+  width: 50%;
+}
+
+.carImg {
+  display: flex;
+  justify-content: center;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background-color: white;
+  width: 50%;
+}
+
+#aboutmeTitle {
+  color: white;
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.aboutmeTitle {
+  color: white;
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.carModelImg {
+  width: 250px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.carModelTitle {
+  color: gray;
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.carModelText {
+  color: white;
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 10px;
+}
+
+.cardModelCard {
+  width: 250px;
+  padding: 10px;
+  background-color: rgba(51, 51, 51, 0.709);
+  border-radius: 20px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.cardModelCard:hover {
+  transform: translateY(-10px);
+  transition: 0.5s;
+}
+#carModels {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 100px;
+}
+
+.info {
+  color: white;
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 20px;
+}
+
+.maketTitle {
+  color: white;
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.maket {
+  display: flex;
+}
+
+#keonigseggMaket {
+  background-color: rgb(51, 51, 51);
+  width: 683px;
+  height: 800px;
+  object-fit: contain;
+  margin-top: 100px;
+  border-radius: 10px;
+}
+
+.maketInfo {
+  display: flex;
+  flex-direction: column;
+  margin-left: 100px;
+  margin-top: 100px;
+}
+
+#engeeneringTitle {
+  color: white;
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  margin-top: 50px;
+}
+
+#somecarTitle {
+  color: white;
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  margin-top: 50px;
+}
